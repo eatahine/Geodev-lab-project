@@ -1,0 +1,5 @@
+from pyproj import Transformer
+
+to_utm = Transformer.from_crs("epsg:4326", "epsg:32631", always_xy=True)
+x, y = to_utm.transform(3.8964, 7.4443)
+print("UTM Easting:", round(x,1), "Northing:", round(y, 1))

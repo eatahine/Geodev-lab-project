@@ -32,3 +32,10 @@ week-9:  summary.py gave a summary of the data using just functions that were br
 
 # Month 3 - Geospatial Python and Automation 
 week-10:  Geopandas exploration, join and maps
+         https://github.com/eatahine/Geodev-lab-project/tree/main/Month_3/week-10
+
+week-11: Reprojection and Spatial operations
+         https://github.com/eatahine/Geodev-lab-project/tree/main/Month_3/week-11
+
+week-12: Raster inspection, NDVI and Zonal statistics
+         https://github.com/eatahine/Geodev-lab-project/tree/main/Month_3/week-12

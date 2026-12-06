@@ -10,16 +10,16 @@ with rasterio.open("data/raw/dem.tif") as src:
     profile = src.profile
     profile.update(crs=target_crs, transform=transform, width=width, height=height)
 
-with rasterio.open("data/processed/dem_wgs84.tif", "w", **profile) as dst:
-    reproject(
-        source=rasterio.band(src, 1),
-        destination=rasterio.band(dst, 1),
-        src_transform=src.transform,
-        src_crs=src.crs,
-        dst_transform=transform,
-        dst_crs=target_crs,
-        resampling=Resampling.bilinear
-    )
+    with rasterio.open("data/processed/dem_wgs84.tif", "w", **profile) as dst:
+        reproject(
+            source=rasterio.band(src, 1),
+            destination=rasterio.band(dst, 1),
+            src_transform=src.transform,
+            src_crs=src.crs,
+            dst_transform=transform,
+            dst_crs=target_crs,
+            resampling=Resampling.bilinear
+        )
 
 with rasterio.open("data/processed/dem_wgs84.tif") as check:
     print("New CRS:", check.crs)
